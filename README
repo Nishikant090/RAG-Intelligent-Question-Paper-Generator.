@@ -1,0 +1,29 @@
+This project builds a simple Retrieval-Augmented Generation (RAG) system using the book Speech and Language Processing (Jurafsky & Martin, 2007).
+
+The system can:
+
+Extract text from a PDF
+
+Create embeddings using Sentence Transformers
+
+Store embeddings in FAISS
+
+Retrieve relevant content
+
+Generate answers to queries
+
+Generate MCQ question papers based on selected topics
+
+🛠️ Technologies Used
+
+Python
+
+Google Colab
+
+pdfplumber
+
+SentenceTransformers
+
+FAISS
+
+HuggingFace Transformers
